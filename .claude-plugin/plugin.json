@@ -1,0 +1,14 @@
+{
+  "name": "banyan-roots",
+  "displayName": "Banyan Roots",
+  "version": "1.0.0",
+  "description": "A chief of staff for complex knowledge work. Claude keeps your Notion notebook filed and current from any chat, and plans your month, week and day with you. Setup scans the Notion you already have and adapts to it.",
+  "author": {
+    "name": "Banyan Outcomes",
+    "url": "https://banyanoutcomes.com"
+  },
+  "homepage": "https://github.com/Banyan-Outcomes/claude-hearts-notion",
+  "repository": "https://github.com/Banyan-Outcomes/claude-hearts-notion",
+  "license": "MIT",
+  "keywords": ["notion", "planning", "notes", "to-do", "productivity", "chief of staff"]
+}

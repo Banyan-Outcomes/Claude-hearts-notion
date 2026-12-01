@@ -1,0 +1,17 @@
+{
+  "name": "banyan-outcomes",
+  "owner": {
+    "name": "Banyan Outcomes"
+  },
+  "metadata": {
+    "description": "Plugins from Banyan Outcomes."
+  },
+  "plugins": [
+    {
+      "name": "banyan-roots",
+      "source": "./",
+      "description": "A chief of staff for complex knowledge work: a Notion notebook kept current from any chat, and month, week and day plans made with you.",
+      "version": "1.0.0"
+    }
+  ]
+}

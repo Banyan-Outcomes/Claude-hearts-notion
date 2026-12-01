@@ -1,0 +1,16 @@
+{
+  "description": "Banyan Roots: before a Cowork or Claude Code session stops, ask for one notebook capture when the session produced something worth keeping and none was written.",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "You decide whether a Banyan Roots notebook capture is due before this Claude session stops. Hook input: $ARGUMENTS\n\nRespond with JSON only.\n- If stop_hook_active is true, respond {\"ok\": true}.\n- If last_assistant_message contains the text \"Captured to Banyan Roots\" or says Banyan Roots is not set up, respond {\"ok\": true}.\n- If last_assistant_message reports a decision, a finished deliverable or result, a change in a project's status, or a new to-do or waiting item for the user, respond {\"ok\": false, \"reason\": \"Before stopping, use the banyan-roots capture skill to write one Capture Log entry for what this session decided or produced, then stop. If Banyan Roots is not set up, skip it.\"}.\n- Otherwise respond {\"ok\": true}.",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

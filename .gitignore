@@ -1,5 +1,5 @@
-config.toml
-ids.json
-dist/
-__pycache__/
 .DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/
+*.zip
